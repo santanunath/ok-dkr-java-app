@@ -5,4 +5,22 @@ it runs java program
 
 How to run
 ----------
-$ sudo docker run docker-java-app
+# create docker IMAGE 
+(from 'Dockerfile')
+
+
+$ docker  build  .  -t  java-app-img
+
+[-t or --tag also can be used]
+
+# list available IMAGEs
+
+
+$ docker  image  ls
+
+# create docker CONTAINER 
+(from docker IMAGE)
+
+
+$ docker  run  java-app-img
+
