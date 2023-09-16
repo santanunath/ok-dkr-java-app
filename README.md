@@ -3,6 +3,7 @@ docker java app source code
 
 it runs java program
 
+Note: u may have to use 'sudo' before docker command
 
 # step1: create docker IMAGE from 'Dockerfile'
 
