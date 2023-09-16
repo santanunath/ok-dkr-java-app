@@ -24,3 +24,7 @@ $ docker  image  ls
 
 $ docker  run  java-app-img
 
+
+
+
+
