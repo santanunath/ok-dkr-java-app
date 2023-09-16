@@ -13,7 +13,7 @@ $ docker  build  .  -t  java-app-img
 [-t or --tag also can be used]
 
 
-# step2: list available IMAGEs
+# step2: list available IMAGEs (optional)
 
 $ docker  image  ls
 
