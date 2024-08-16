@@ -5,7 +5,7 @@ it runs java program
 
 Note: u may have to use 'sudo' before docker command
 
-# step1: create IMAGE from 'Dockerfile'
+## step1: create IMAGE from 'Dockerfile'
 
 
 $ docker  build  .  -t  java-app-img
