@@ -1,0 +1,8 @@
+services:
+
+  java-app:
+    container_name: java-app
+    build:
+      context: .
+      dockerfile: Dockerfile
+      
